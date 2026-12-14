@@ -6,7 +6,7 @@ public class SelectionSort {
 
         for (int i = 0; i < n - 1; i++) {
             int minPos = i; // let suppose minPos is curr pos
-            for (int j = i + 1; j < n - 1; j++) {
+            for (int j = i + 1; j < n ; j++) {
                 if (arr[minPos] > arr[j]) {
                     minPos = j;
                 }
